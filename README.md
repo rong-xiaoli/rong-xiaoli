@@ -64,14 +64,14 @@ YAML         6 mins                🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 ---
 
 <!--START_SECTION:activity-->
-1. 📝 Committed to main in a private repository
-2. 📝 Committed to writing in a private repository
-3. 📝 Committed to main in a private repository
-4. 🔎 Created PR in a private repository
-5. 🔎 Updated PR in a private repository
-6. 🗣 Commented on a review of PR in a private repository
+1. 📝 Committed to feat/split-cap in a private repository
+2. 📝 Committed to main in a private repository
+3. 📝 Committed to writing in a private repository
+4. 📝 Committed to main in a private repository
+5. 🔎 Created PR in a private repository
+6. 🔎 Updated PR in a private repository
 7. 🗣 Commented on a review of PR in a private repository
 8. 🗣 Commented on a review of PR in a private repository
-9. 🔎 Created PR in a private repository
-10. 🔎 Updated PR in a private repository
+9. 🗣 Commented on a review of PR in a private repository
+10. 🔎 Created PR in a private repository
 <!--END_SECTION:activity-->
