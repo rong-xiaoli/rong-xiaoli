@@ -64,14 +64,14 @@ YAML         6 mins                🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 ---
 
 <!--START_SECTION:activity-->
-1. 📝 Committed to feat/split-cap in a private repository
-2. 📝 Committed to main in a private repository
-3. 📝 Committed to writing in a private repository
-4. 📝 Committed to main in a private repository
-5. 🔎 Created PR in a private repository
-6. 🔎 Updated PR in a private repository
-7. 🗣 Commented on a review of PR in a private repository
+1. ⭐ Starred [LingJingMaster/SUES_CS_Courses](https://github.com/LingJingMaster/SUES_CS_Courses)
+2. 📝 Committed to feat/split-cap in a private repository
+3. 📝 Committed to main in a private repository
+4. 📝 Committed to writing in a private repository
+5. 📝 Committed to main in a private repository
+6. 🔎 Created PR in a private repository
+7. 🔎 Updated PR in a private repository
 8. 🗣 Commented on a review of PR in a private repository
 9. 🗣 Commented on a review of PR in a private repository
-10. 🔎 Created PR in a private repository
+10. 🗣 Commented on a review of PR in a private repository
 <!--END_SECTION:activity-->
